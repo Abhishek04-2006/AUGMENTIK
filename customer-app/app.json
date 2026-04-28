@@ -1,0 +1,26 @@
+{
+  "expo": {
+    "name": "Support Queue",
+    "slug": "support-queue-customer",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "platforms": ["ios", "android", "web"],
+    "assetBundlePatterns": ["**/*"],
+    "android": {
+      "package": "com.supportqueue.customer",
+      "adaptiveIcon": {
+        "backgroundColor": "#4a90e2"
+      }
+    },
+    "ios": {
+      "bundleIdentifier": "com.supportqueue.customer"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "backendUrl": "https://support-queue-backend.onrender.com"
+    }
+  }
+}
