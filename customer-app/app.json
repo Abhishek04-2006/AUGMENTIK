@@ -20,7 +20,7 @@
       "favicon": "./assets/favicon.png"
     },
     "extra": {
-      "backendUrl": "https://support-queue-backend.onrender.com"
+      "backendUrl": "https://augmentiksupport-queue-backend.onrender.com"
     }
   }
 }

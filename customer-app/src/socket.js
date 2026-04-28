@@ -5,7 +5,7 @@ import { io } from 'socket.io-client';
 // For production: set EXPO_PUBLIC_BACKEND_URL in eas.json / app config
 const BACKEND_URL =
   process.env.EXPO_PUBLIC_BACKEND_URL ||
-  'https://support-queue-backend.onrender.com';
+  'https://augmentiksupport-queue-backend.onrender.com';
 
 let socket = null;
 
